@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F4D04E;
+    font-family: 'Figtree', Sans-serif;
+}
+
+.card{
+    background-color: #fff;
+    width: 327px;
+    height: 501px;
+    padding: 24px;
+    margin: 10vh auto;
+    border-radius: 20px;
+    border: 1px solid #111111;
+    box-shadow: 8px 8px #000;
+}
+
+img{
+    margin: 0 auto;
+    width: 279px;
+    height: 200px;
+}
+
+.type{
+    width: 73px;
+    height: 26px;
+    background-color: #F4D04E;
+    text-align: center;
+    font-weight: 800;
+    font-size: 12px;
+    line-height: 150%;
+    border-radius: 4px;
+    padding: 4px;
+    color: #111111;
+}
+
+.date{
+    padding-top: 12px;
+    font-size: 12px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    font-weight: 500;
+}
+
+.course{
+    font-size: 20px;
+    padding: 12px 0px;
+    font-weight: 900;
+    line-height: 150%;
+}
+
+.course:hover{
+    color: #F4D04E;
+}
+.lower{
+    color: #6B6B6B;
+    font-size: 14px;
+    line-height: 150%;
+    font-weight: 350;
+}
+
+.instructor{
+    padding-top: 24px;
+}
+
+.instructor-img{
+    width: 32px;
+    height: 32px;
+    margin-bottom: -0.6em;
+}
+
+.instructor h2{
+    font-size: 14px;
+    display: inline;
+    padding-left: 12px;
+    color: #111111;
+    font-weight: 800;
+    line-height: 150%;
+    text-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+br{
+    display: none;
+}
+
+@media (min-width:700px){
+
+.card{
+    width: 384px;
+    height: 522px;
+}
+
+img{
+    width: 336px;
+    height: 200px;
+}
+
+.type{
+    margin-top: 28px;
+    width: 82px;
+    height: 29px;
+    font-size: 14px;
+}
+
+
+.date{
+    font-size: 14px;
+}
+
+.course{
+    font-size: 24px;
+}
+
+.lower{
+    font-size: 16px;
+}
+
+.instructor h2{
+    font-size: 14px;
+}
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
